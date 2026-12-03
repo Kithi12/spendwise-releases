@@ -8,7 +8,7 @@ https://spendwise-two-lyart.vercel.app
 
 ## Download
 
-[Download the latest Spendwise.apk](https://github.com/YOUR-USERNAME/spendwise-releases/releases/latest/download/Spendwise.apk)
+[Download the latest Spendwise.apk](https://github.com/Kithi12/spendwise-releases/releases/latest/download/Spendwise.apk)
 
 ## Install
 
